@@ -1,15 +1,15 @@
-{% set version = "5.0-1" %}
+{% set version = "5.2-1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-metafor
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/metafor_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/metafor/metafor_{{ version }}.tar.gz
-  sha256: 54981c37bd453a7d21198f7819a64d8b699fb3fe32700c492d659eb4f2fbfe18
+  sha256: 25c421cf52279294b11ab3166adfeb327dd22034a03a46487f081a19a163339b
 
 build:
   number: 0
